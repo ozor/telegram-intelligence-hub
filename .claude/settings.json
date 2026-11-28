@@ -1,0 +1,12 @@
+{
+    "permissions": {
+        "deny": [
+            "Read(./.env)",
+            "Read(./.env.backup)",
+            "Read(./.env.production)",
+            "Read(~/.config/tih/**)",
+            "Edit(./.idea/**)",
+            "Bash(git push:*)"
+        ]
+    }
+}
